@@ -32,10 +32,10 @@
 
 <p align="center">
   <!-- 基础个人数据概览卡片（无框扁平化 + 品牌蓝主色 + 中文）— 由 Actions 每日预生成静态 SVG -->
-  <img src="./cards/github-stats.svg" alt="GitHub 数据概览" />
+  <img src="./cards/github-stats.svg" alt="GitHub 数据概览" width="56%" />
   &nbsp;&nbsp;
   <!-- 常用编程语言占比卡片（完整进度条视图 + 无框 + 品牌蓝主色 + 中文）— 由 Actions 每日预生成静态 SVG -->
-  <img src="./cards/top-langs.svg" alt="常用编程语言" />
+  <img src="./cards/top-langs.svg" alt="常用编程语言" width="36%" />
 </p>
 
 ---
